@@ -1,0 +1,15 @@
+name: GliderBar
+alias: Glider Bar
+description: Minecraft-style hotbar of gliders. Scroll the mouse wheel over the bar (or Shift/Ctrl/Alt + wheel anywhere) to put another glider on, so your usual glider key opens the one you picked. Shows when the glider can be opened again and never swaps in the air.
+author: Ako/Defou1t
+repo: Defou1t/GliderBar
+branch: main
+tags:
+  - QoL
+  - UI
+keywords:
+  - glider
+  - wings
+  - hotbar
+  - swap
+  - wheel
